@@ -13,6 +13,7 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parent.parent
 RAW = "https://raw.githubusercontent.com/Build-Secure-Protect/BSP-Server-Assets/main/"
 SKIP_DIRS = {".git", "tools"}
+PX = 256                     # pixels per block the pictures are made at
 SKIP_FILES = {"ASSET-LINKS.md", "LICENSE", ".gitattributes", ".gitignore", ".DS_Store", "README.md"}
 
 
@@ -46,15 +47,16 @@ def main():
         folder = str(rel.parent) if rel.parent != Path(".") else "Other"
         groups.setdefault(folder, []).append(rel)
     out = ["# BSP Server Assets: links", "",
-           "Public addresses of every asset in this repo, for the server's panels, tutorials and anything else that loads a picture from the web.",
+           "Public addresses of every asset in this repo, for the server's panels, tutorials and anything else that loads a picture from the web. Blocks is the sign size each picture is made for, at 256 px per block.",
            "They work once the files are pushed to GitHub. Remake this list with `python3 tools/make_links.py`.", ""]
     for folder, files in groups.items():
-        out += [f"## {folder}", "", "| File | Size | Address |", "|---|---|---|"]
+        out += [f"## {folder}", "", "| File | Blocks | Pixels | Address |", "|---|---|---|---|"]
         for rel in files:
             wh = size(ROOT / rel)
             dims = f"{wh[0]} x {wh[1]}" if wh else ""
+            blocks = f"{wh[0] // PX} x {wh[1] // PX}" if wh and wh[0] % PX == 0 and wh[1] % PX == 0 else ""
             url = RAW + "/".join(quote(part) for part in rel.parts)
-            out.append(f"| {rel.name} | {dims} | `{url}` |")
+            out.append(f"| {rel.name} | {blocks} | {dims} | `{url}` |")
         out.append("")
     (ROOT / "ASSET-LINKS.md").write_text("\n".join(out))
     print(f"ASSET-LINKS.md: {sum(len(f) for f in groups.values())} files in {len(groups)} folders")
