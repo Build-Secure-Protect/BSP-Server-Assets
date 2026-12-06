@@ -13,6 +13,7 @@ They work once the files are pushed to GitHub. Remake this list with `python3 to
 | bsp-mine-4.png | 5 x 4 | 1280 x 1024 | `https://raw.githubusercontent.com/Build-Secure-Protect/BSP-Server-Assets/main/Spawn%20Signs/bsp-mine-4.png` |
 | bsp-mine-5.png | 5 x 4 | 1280 x 1024 | `https://raw.githubusercontent.com/Build-Secure-Protect/BSP-Server-Assets/main/Spawn%20Signs/bsp-mine-5.png` |
 | bsp-mines-welcome.png | 5 x 3 | 1280 x 768 | `https://raw.githubusercontent.com/Build-Secure-Protect/BSP-Server-Assets/main/Spawn%20Signs/bsp-mines-welcome.png` |
+| bsp-shopping-district.png | 5 x 4 | 1280 x 1024 | `https://raw.githubusercontent.com/Build-Secure-Protect/BSP-Server-Assets/main/Spawn%20Signs/bsp-shopping-district.png` |
 | bsp-welcome-sign-shop.png | 5 x 2 | 1280 x 512 | `https://raw.githubusercontent.com/Build-Secure-Protect/BSP-Server-Assets/main/Spawn%20Signs/bsp-welcome-sign-shop.png` |
 | bsp-welcome-sign.png | 5 x 2 | 1280 x 512 | `https://raw.githubusercontent.com/Build-Secure-Protect/BSP-Server-Assets/main/Spawn%20Signs/bsp-welcome-sign.png` |
 
