@@ -3,6 +3,12 @@
 Public addresses of every asset in this repo, for the server's panels, tutorials and anything else that loads a picture from the web. Blocks is the sign size each picture is made for, at 256 px per block.
 They work once the files are pushed to GitHub. Remake this list with `python3 tools/make_links.py`.
 
+## Sanctuary Signs
+
+| File | Blocks | Pixels | Address |
+|---|---|---|---|
+| bsp-sanctuary-welcome.png | 5 x 4 | 1280 x 1024 | `https://raw.githubusercontent.com/Build-Secure-Protect/BSP-Server-Assets/main/Sanctuary%20Signs/bsp-sanctuary-welcome.png` |
+
 ## Spawn Signs
 
 | File | Blocks | Pixels | Address |
